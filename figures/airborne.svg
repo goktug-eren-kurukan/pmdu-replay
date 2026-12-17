@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Segoe UI,Arial,sans-serif" role="img"><title>Warnings before touchdown</title><rect width="640" height="480" fill="#fff"/>
+<text x="28" y="42" font-size="25" font-weight="650" text-anchor="start" fill="#162d39">Warnings before touchdown</text>
+<text x="28" y="74" font-size="18" font-weight="400" text-anchor="start" fill="#506570">Hybrid detector · 14 simulated flights per fault</text>
+<circle cx="36.00" cy="112" r="7" fill="#007964"/>
+<text x="51" y="118" font-size="18" font-weight="600" text-anchor="start" fill="#007964">Before touchdown</text>
+<circle cx="293.00" cy="112" r="7" fill="#ba531e"/>
+<text x="308" y="118" font-size="18" font-weight="600" text-anchor="start" fill="#ba531e">At or after touchdown</text>
+<text x="28" y="170" font-size="18" font-weight="500" text-anchor="start" fill="#162d39">Cell resistance rise</text>
+<circle cx="238.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="259.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="280.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="301.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="322.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="343.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="364.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="385.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="406.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="427.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="448.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="469.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="490.00" cy="164" r="7.5" fill="#007964"/>
+<circle cx="511.00" cy="164" r="7.5" fill="#ba531e"/>
+<text x="606" y="170" font-size="19" font-weight="600" text-anchor="end" fill="#162d39">13/14</text>
+<text x="28" y="217" font-size="18" font-weight="500" text-anchor="start" fill="#162d39">ESC oscillation</text>
+<circle cx="238.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="259.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="280.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="301.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="322.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="343.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="364.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="385.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="406.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="427.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="448.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="469.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="490.00" cy="211" r="7.5" fill="#007964"/>
+<circle cx="511.00" cy="211" r="7.5" fill="#007964"/>
+<text x="606" y="217" font-size="19" font-weight="600" text-anchor="end" fill="#162d39">14/14</text>
+<text x="28" y="264" font-size="18" font-weight="500" text-anchor="start" fill="#162d39">ESC friction</text>
+<circle cx="238.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="259.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="280.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="301.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="322.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="343.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="364.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="385.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="406.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="427.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="448.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="469.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="490.00" cy="258" r="7.5" fill="#007964"/>
+<circle cx="511.00" cy="258" r="7.5" fill="#007964"/>
+<text x="606" y="264" font-size="19" font-weight="600" text-anchor="end" fill="#162d39">14/14</text>
+<text x="28" y="311" font-size="18" font-weight="500" text-anchor="start" fill="#162d39">Camera overcurrent</text>
+<circle cx="238.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="259.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="280.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="301.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="322.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="343.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="364.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="385.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="406.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="427.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="448.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="469.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="490.00" cy="305" r="7.5" fill="#007964"/>
+<circle cx="511.00" cy="305" r="7.5" fill="#007964"/>
+<text x="606" y="311" font-size="19" font-weight="600" text-anchor="end" fill="#162d39">14/14</text>
+<text x="28" y="358" font-size="18" font-weight="500" text-anchor="start" fill="#162d39">Controller rail</text>
+<circle cx="238.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="259.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="280.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="301.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="322.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="343.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="364.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="385.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="406.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="427.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="448.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="469.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="490.00" cy="352" r="7.5" fill="#007964"/>
+<circle cx="511.00" cy="352" r="7.5" fill="#007964"/>
+<text x="606" y="358" font-size="19" font-weight="600" text-anchor="end" fill="#162d39">14/14</text>
+<text x="28" y="405" font-size="18" font-weight="500" text-anchor="start" fill="#162d39">Connector dropout</text>
+<circle cx="238.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="259.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="280.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="301.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="322.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="343.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="364.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="385.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="406.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="427.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="448.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="469.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="490.00" cy="399" r="7.5" fill="#007964"/>
+<circle cx="511.00" cy="399" r="7.5" fill="#007964"/>
+<text x="606" y="405" font-size="19" font-weight="600" text-anchor="end" fill="#162d39">14/14</text>
+<text x="28" y="452" font-size="18" font-weight="500" text-anchor="start" fill="#162d39">Sensor drift</text>
+<circle cx="238.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="259.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="280.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="301.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="322.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="343.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="364.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="385.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="406.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="427.00" cy="446" r="7.5" fill="#007964"/>
+<circle cx="448.00" cy="446" r="7.5" fill="#ba531e"/>
+<circle cx="469.00" cy="446" r="7.5" fill="#ba531e"/>
+<circle cx="490.00" cy="446" r="7.5" fill="#ba531e"/>
+<circle cx="511.00" cy="446" r="7.5" fill="#ba531e"/>
+<text x="606" y="452" font-size="19" font-weight="600" text-anchor="end" fill="#162d39">10/14</text>
+</svg>

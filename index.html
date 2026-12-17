@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compare a learned anomaly detector with electrical checks in seven simulated UAV flights.">
+  <title>PMDU · Flight replay</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="flights.js" defer></script>
+  <script src="replay.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><svg viewBox="0 0 44 24" width="44" height="24" aria-hidden="true"><path d="M1 13h9l5-10 7 18 6-13 4 5h11" fill="none" stroke="#7ee7cf" stroke-width="3"/></svg>PMDU <span>/</span> Flight replay</div>
+  <a href="https://github.com/goktug-eren-kurukan/pmdu-replay">GitHub ↗</a>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div><div class="label">UAV power diagnostics · Simulation</div><h1>When does the warning arrive?</h1></div>
+    <label class="label">Flight scenario<select id="flight"></select></label>
+  </div>
+  <section class="instrument" aria-label="Flight data">
+    <div class="plot">
+      <div class="plot-head"><h2>Detector scores</h2><output id="time"></output></div>
+      <div class="legend">
+        <span class="hybrid">Hybrid <b id="h"></b></span>
+        <span class="rules">Rules <b id="r"></b></span>
+        <span class="ae">Autoencoder <b id="a"></b></span>
+      </div>
+      <div id="chart"><svg id="plot" role="img" aria-label="Detector scores over flight time in seconds. Each score is divided by its own threshold."></svg></div>
+      <div class="transport">
+        <button id="play" type="button">Play</button>
+        <input id="seek" aria-label="Flight time in seconds" type="range" min="0" step="0.1">
+        <select id="speed" aria-label="Playback speed"><option>1×</option><option selected>4×</option><option>10×</option></select>
+      </div>
+    </div>
+    <aside>
+      <div class="label">Recorded state</div>
+      <h2 id="state"></h2>
+      <dl>
+        <div><dt>Pack voltage</dt><dd id="volts"></dd></div>
+        <div><dt>Pack current</dt><dd id="amps"></dd></div>
+        <div><dt>Battery charge</dt><dd id="charge"></dd></div>
+      </dl>
+      <div class="label">Jump to event</div>
+      <div id="events"></div>
+    </aside>
+  </section>
+  <p id="note"></p>
+  <details>
+    <summary>How to read the plot</summary>
+    <p>Drag the slider or click the plot to inspect a sample. Each trace reaches 1 at its own threshold. On flights with large peaks, the scale compresses above 1. The autoencoder learns normal operation. The hybrid combines its error with electrical checks and requires a sustained crossing before raising a warning.</p>
+    <p>The warning can stay on for ten seconds after the alarm ends. Samples are stored about once a second, with extra points at alarm and source changes. This page replays recorded outputs from a C reference implementation. It runs no onboard model and connects to no hardware.</p>
+  </details>
+  <section class="results">
+    <div class="label">Separate evaluation · Set C</div>
+    <h2>What changed across 398 simulated flights?</h2>
+    <p>Rules and the hybrid each flagged 98 of 98 faults. Both caught 93 before touchdown. On all 14 flights with an oscillating motor controller, the hybrid warned earlier.</p>
+    <div class="graphs">
+      <figure><img src="figures/delay.svg" alt="All 14 paired ESC delays, with median warning times of 24.2 seconds for hybrid and 49 seconds for rules."></figure>
+      <figure><img src="figures/airborne.svg" alt="Of 98 faults, five first warnings came at or after touchdown. Counts are grouped by fault type."></figure>
+    </div>
+    <p>These seven replays are examples from a different set. The board still needs bench testing.</p>
+  </section>
+</main>
+<footer class="wrap">Electrical and Electronics Engineering · Senior design project · Gazi University</footer>
+</body>
+</html>
