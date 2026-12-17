@@ -2,7 +2,9 @@
 
 For our senior design project at Gazi University, we're building a power management and distribution unit (PMDU) for a UAV. I worked on the data pipeline, fault detection and the C implementation of the diagnostic model. This repo contains a browser replay of that part of the project.
 
-**[Download the demo](https://github.com/goktug-eren-kurukan/pmdu-replay/archive/refs/heads/main.zip)** · Unzip it and open `index.html` in a browser. It runs offline.
+**[Open the interactive replay](https://goktug-eren-kurukan.github.io/pmdu-replay/)**
+
+To run it offline, [download the ZIP](https://github.com/goktug-eren-kurukan/pmdu-replay/archive/refs/heads/main.zip), unzip it and open `index.html` in a browser.
 
 ![A simulated ESC fault at the first warning. The hybrid score has reached 1.02 while the rules are still at 0.54.](figures/replay.png)
 
